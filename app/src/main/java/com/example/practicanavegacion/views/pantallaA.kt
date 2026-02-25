@@ -8,7 +8,7 @@ import androidx.compose.foundation.layout.Column
 
 @Composable
 fun PantallaA(navController: NavController) {
-    val nombres = listOf("Jose", "Luis", "Mota")
+    val nombres = listOf("Sergio", "Xochitl", "Mariana")
 
     Column {
         Text("Lista de Nombres")
